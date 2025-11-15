@@ -1,0 +1,23 @@
+.chart-container {
+  margin-bottom: 1.5rem;
+}
+
+.chart-container h3 {
+  margin-bottom: 1rem;
+}
+
+.chart-content {
+  position: relative;
+  height: 300px;
+}
+
+.chart-loading,
+.chart-error {
+  text-align: center;
+  padding: 2rem;
+  color: #6b7280;
+}
+
+.chart-error {
+  color: var(--danger-color);
+}
